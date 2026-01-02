@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sani Rai – Dental Nurse Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Soft animated medical glow background -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Fullscreen Navigation -->
+  <div class="overlay-nav" id="overlayNav">
+    <button class="overlay-close" id="overlayClose">Close ✕</button>
+    <nav class="overlay-menu">
+      <a href="#home" class="overlay-link" style="--i:1">Home</a>
+      <a href="#about" class="overlay-link" style="--i:2">About</a>
+      <a href="#experience" class="overlay-link" style="--i:3">Experience</a>
+      <a href="#qualifications" class="overlay-link" style="--i:4">Qualifications</a>
+      <a href="#contact" class="overlay-link" style="--i:5">Contact / CV</a>
+    </nav>
+  </div>
+
+  <!-- Hamburger -->
+  <button class="nav-toggle" id="navToggle">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- TOP NAVIGATION BAR -->
+<nav class="top-nav">
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#qualifications">Qualifications</a></li>
+    <li><a href="#contact">Contact / CV</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="hero-inner" id="heroInner">
+      <div class="hero-text">
+        <h1 class="hero-title">Sani Rai</h1>
+        <p class="hero-subtitle">Dental Nurse (GDC: 329734)</p>
+        <p class="hero-description">
+          Compassionate and detail-oriented dental nurse providing chairside assistance,
+          infection control, and patient reassurance in fast-paced clinical environments.
+        </p>
+        <div class="hero-buttons">
+          <a href="Sani-Rai-CV.pdf" class="btn btn-primary">View CV</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-card" id="heroPhoto">
+        <img src="images/image1.jpg" alt="Sani Rai" />
+        <div class="photo-glow"></div>
+      </div>
+    </div>
+
+    <!-- Frosted floating info cards -->
+    <div class="hero-cards">
+      <div class="hero-card glass" data-depth="0.08">
+        <span class="hero-card-icon">🦷</span>
+        <div class="hero-card-text">
+          <h3>Chairside Assistance</h3>
+          <p>Experienced in four-handed dentistry and restorative procedures.</p>
+        </div>
+      </div>
+      <div class="hero-card glass" data-depth="0.14">
+        <span class="hero-card-icon">🧤</span>
+        <div class="hero-card-text">
+          <h3>Infection Control</h3>
+          <p>CPD-trained in decontamination and cross-infection prevention.</p>
+        </div>
+      </div>
+      <div class="hero-card glass" data-depth="0.2">
+        <span class="hero-card-icon">❤️</span>
+        <div class="hero-card-text">
+          <h3>Patient-Centred Care</h3>
+          <p>Focused on reassurance, comfort and clear communication.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Diagonal light sweep -->
+    <div class="hero-diagonal"></div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section section-soft"></section>
+    <h2 class="section-title reveal">About Me</h2>
+    <p class="section-text reveal">
+      I am a caring, patient-focused Dental Nurse with experience in restorative, surgical,
+      and general procedures. Skilled in infection control, dental charting, sterilisation, and
+      patient reassurance—ensuring every patient feels safe and supported.
+    </p>
+
+    <div class="skills-icons reveal">
+      <div class="icon-box"><span>🦷</span> Chairside Assistance</div>
+      <div class="icon-box"><span>💬</span> Patient Reassurance</div>
+      <div class="icon-box"><span>📋</span> Dental Charting</div>
+      <div class="icon-box"><span>🧴</span> Infection Control</div>
+      <div class="icon-box"><span>🧪</span> Sterilisation</div>
+      <div class="icon-box"><span>📦</span> Stock Control</div>
+      <div class="icon-box"><span>👥</span> Teamwork</div>
+      <div class="icon-box"><span>⏱</span> Time Management</div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-dark">
+    <h2 class="section-title reveal">Experience</h2>
+
+    <div class="experience-grid">
+      <article class="experience-card reveal">
+        <h3>Trainee Dental Nurse</h3>
+        <p class="place">Central Dental Care &mdash; Wembley</p>
+        <p class="date">01/2023 – 07/2024</p>
+        <ul>
+          <li>Assisted during general, surgical, and restorative procedures.</li>
+          <li>Prepared treatment rooms and sterilised instruments.</li>
+          <li>Monitored patients before and after treatment.</li>
+          <li>Maintained stock levels and ordered materials.</li>
+        </ul>
+      </article>
+
+      <article class="experience-card reveal">
+        <h3>Trainee Dental Nurse</h3>
+        <p class="place">Toothi Dental &mdash; Edgware</p>
+        <p class="date">03/2022 – 11/2022</p>
+        <ul>
+          <li>Four-handed dentistry and chairside support.</li>
+          <li>Supported clinical operations and patient flow.</li>
+          <li>Assisted reception with bookings and patient queries.</li>
+          <li>Helped with sterilisation and infection control.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- QUALIFICATIONS -->
+  <section id="qualifications" class="section section-soft">
+    <h2 class="section-title reveal">Qualifications &amp; Skills</h2>
+
+    <div class="qualification-columns">
+      <div class="qual-col reveal">
+        <h3>Qualifications</h3>
+        <ul>
+          <li><strong>2024</strong> &mdash; NEBDN National Diploma, London</li>
+          <li><strong>2024</strong> &mdash; CPD Infection Control, London</li>
+          <li><strong>2019</strong> &mdash; GED, Kathmandu</li>
+          <li><strong>2016</strong> &mdash; A Level, GEMS Nepal</li>
+        </ul>
+      </div>
+      <div class="qual-col reveal">
+        <h3>Key Skills</h3>
+        <ul>
+          <li>Chairside assistance &amp; record keeping</li>
+          <li>Infection prevention &amp; decontamination</li>
+          <li>Patient reassurance and communication</li>
+          <li>Stock control and ordering</li>
+          <li>Multidisciplinary teamwork</li>
+          <li>Time management in busy clinics</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-dark contact-section">
+    <h2 class="section-title reveal">Contact</h2>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p>Email:
+          <a href="mailto:raisanee97@gmail.com">raisanee97@gmail.com</a>
+        </p>
+        <p>Phone:
+          <a href="tel:+447733620296">+44 7733 620296</a>
+        </p>
+        <p>Location: Blandford Forum, UK</p>
+
+        <a href="Sani-Rai-CV.pdf" class="btn btn-primary contact-cv">Download CV</a>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Email Address" required />
+        <textarea id="message" rows="4" placeholder="Message" required></textarea>
+        <button type="submit" class="btn btn-outline">Send Message</button>
+        <p class="success-msg" id="successMsg">Message sent successfully.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Sani Rai &mdash; Dental Nurse</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
